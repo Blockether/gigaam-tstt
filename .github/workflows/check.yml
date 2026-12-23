@@ -1,0 +1,14 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make CFLAGS="-O3 -std=c99 -Wall -Wextra -Wno-unused-function -Wno-unused-parameter -Werror" all shared
+      - run: python3 -m py_compile tools/bench.py tools/convert.py

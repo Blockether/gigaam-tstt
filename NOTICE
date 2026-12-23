@@ -1,0 +1,9 @@
+Weights: GigaAM Multilingual v2 by SberDevices (Salute Developers), MIT License. See LICENSE-gigaam.
+https://huggingface.co/ai-sage/GigaAM-Multilingual-v2, revision c21483b5e185ff32f6fb2e2c801f92f4e7fbfee8.
+Converted to int8 in the .tstt format. Not retrained.
+
+Engine: based on tstt by SPE Labs, commit e4b3532156410f89113f1e747192b065ac9b84c3, MIT License. See LICENSE-tstt.
+https://github.com/spelabs-ai/tstt
+Added here: the GigaAM encoder, its two RNN-T heads and streaming (src/gigaam.inc) and the converter (tools/convert.py).
+
+This project is not affiliated with SberDevices or SPE Labs.
