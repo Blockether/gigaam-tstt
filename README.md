@@ -6,6 +6,8 @@ engine that has no dependencies.
 
 It reads a whole recording or gives you text while someone is still talking.
 
+The model file and its card are on [Hugging Face](https://huggingface.co/Blockether/GigaAM-Multilingual-v2-Q8-TSTT).
+
 ## Try it
 
 You need a C compiler and an arm64 or x86-64 computer with macOS or Linux.
@@ -13,7 +15,7 @@ You need a C compiler and an arm64 or x86-64 computer with macOS or Linux.
 ```sh
 git clone https://github.com/Blockether/gigaam-tstt && cd gigaam-tstt
 make
-curl -LO https://github.com/Blockether/vis/releases/download/assets-pack/gigaam-multilingual-v2.q8.tstt
+curl -LO https://huggingface.co/Blockether/GigaAM-Multilingual-v2-Q8-TSTT/resolve/main/gigaam-multilingual-v2.q8.tstt
 echo "461f86b253b2636f970db0e0c5ff5ca2052d1226a478848531b1c08aa830c147  gigaam-multilingual-v2.q8.tstt" | shasum -a 256 -c
 
 ./build/gigaam -m gigaam-multilingual-v2.q8.tstt --lang pl recording.wav
